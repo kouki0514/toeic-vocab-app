@@ -82,7 +82,7 @@ function QuizTab({ setWordStatus }) {
   const [answered, setAnswered] = useState(false);
   const [selected, setSelected] = useState(null);
   const [done, setDone] = useState(false);
-  const [opts, setOpts] = useState(() => buildOpts(shuffle(WORDS).slice(0, 10), 0));
+  const [opts, setOpts] = useState(() => buildOpts(quizWords, 0));
 
   function buildOpts(words, i) {
     const w = words[i];
