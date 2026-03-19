@@ -1,0 +1,25 @@
+{
+  "short_name": "TOEIC 950+",
+  "name": "TOEIC 950+ 語彙",
+  "description": "TOEIC 950点突破のための語彙学習アプリ",
+  "icons": [
+    {
+      "src": "logo192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "logo512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#2563eb",
+  "background_color": "#1e1b4b",
+  "lang": "ja",
+  "orientation": "portrait"
+}
